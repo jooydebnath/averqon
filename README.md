@@ -1,5 +1,11 @@
 # Averqon Firewall
 
+[![PyPI](https://img.shields.io/pypi/v/averqon)](https://pypi.org/project/averqon/)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.12%2B-blue)](https://www.python.org/)
+[![Stars](https://img.shields.io/github/stars/jooydebnath/averqon)](https://github.com/jooydebnath/averqon/stargazers)
+[![Forks](https://img.shields.io/github/forks/jooydebnath/averqon)](https://github.com/jooydebnath/averqon/network/members)
+
 Linux firewall and IDS/IPS platform in Python 3.12 (nftables first, iptables compatibility), with a REST API, CLI and Next.js dashboard. It owns its own policy model, detection engine and ban lifecycle; it does not wrap UFW or Fail2ban.
 
 > **Read [docs/LIMITATIONS.md](docs/LIMITATIONS.md) before deploying.** Averqon reduces attack surface and automates responses; it is not DDoS protection, and packet enforcement has been verified in network namespaces and CI, not yet on a production install (see "Verification status").
